@@ -66,13 +66,13 @@ Player Hero     & Verification              Collaborator   Source of Links
 
 ### The Characters
 
-| Character | Role in Narrative | Mission Significance |
-| :--- | :--- | :--- |
-| **Ryan** | 👨‍💼 **IT Support Mentor** | Guides the player through tutorials, reviews investigation evidence, and delivers forensic debriefs. |
-| **Alex** | 💻 **Lead Detective (Player)** | The protagonist operating the cyber workstation, inspecting digital artifacts, and neutralizing threats. |
-| **Pia** | 👧 **Project Collaborator** | A classmate whose identity is spoofed by social engineering attackers attempting credential theft. |
-| **Ethan** | 👦 **Technical Teammate** | Assists with team communications and shares files on project network shares. |
-| **Carlo** | 👦 **Classmate** | Sends external design tool links that must be scrutinized for disguised executable malware. |
+| Character | Role in Narrative              | Mission Significance                                                                                     |
+| :-------- | :----------------------------- | :------------------------------------------------------------------------------------------------------- |
+| **Ryan**  | 👨‍💼 **IT Support Mentor**       | Guides the player through tutorials, reviews investigation evidence, and delivers forensic debriefs.     |
+| **Alex**  | 💻 **Lead Detective (Player)** | The protagonist operating the cyber workstation, inspecting digital artifacts, and neutralizing threats. |
+| **Pia**   | 👧 **Project Collaborator**    | A classmate whose identity is spoofed by social engineering attackers attempting credential theft.       |
+| **Ethan** | 👦 **Technical Teammate**      | Assists with team communications and shares files on project network shares.                             |
+| **Carlo** | 👦 **Classmate**               | Sends external design tool links that must be scrutinized for disguised executable malware.              |
 
 ---
 
@@ -194,16 +194,16 @@ CYBERZERØ provides a complete cyber workstation OS built from scratch:
 
 ### Applications Suite
 
-| App Icon | Application | Role in Investigation |
-| :---: | :--- | :--- |
-| 📧 | **Zmail (Email Client)** | Inspect headers, read message bodies, place evidence flags, and submit phishing reports. |
-| 🌐 | **Cyber-Net Browser** | Inspect destination URLs, search threat intelligence databases, and check SSL certificates. |
-| 📁 | **File Explorer (Folder)** | Inspect file properties, reveal true file extensions, and check file sizes and dates. |
-| 🛡️ | **Anti-Virus (Scanner)** | Run heuristic malware scans, view threat diagnosis, and quarantine dangerous payloads. |
-| 📱 | **Phone Link** | Connected smartphone companion with a 2-app mobile launcher (**Messages** & **Calls**) and forensics view. |
-| ⚙️ | **Wi-Fi & Network Settings** | Configure network profiles, disable public file sharing, and isolate adapters during attacks. |
-| 📊 | **Task Manager** | Identify rogue processes, monitor resource usage, and terminate malicious executables. |
-| 📒 | **Sticky Notes** | Draggable, real-time checklist tracking current mission objectives and investigative scoring rules. |
+| App Icon | Application                  | Role in Investigation                                                                                      |
+| :------: | :--------------------------- | :--------------------------------------------------------------------------------------------------------- |
+|    📧    | **Zmail (Email Client)**     | Inspect headers, read message bodies, place evidence flags, and submit phishing reports.                   |
+|    🌐    | **Cyber-Net Browser**        | Inspect destination URLs, search threat intelligence databases, and check SSL certificates.                |
+|    📁    | **File Explorer (Folder)**   | Inspect file properties, reveal true file extensions, and check file sizes and dates.                      |
+|    🛡️    | **Anti-Virus (Scanner)**     | Run heuristic malware scans, view threat diagnosis, and quarantine dangerous payloads.                     |
+|    📱    | **Phone Link**               | Connected smartphone companion with a 2-app mobile launcher (**Messages** & **Calls**) and forensics view. |
+|    ⚙️    | **Wi-Fi & Network Settings** | Configure network profiles, disable public file sharing, and isolate adapters during attacks.              |
+|    📊    | **Task Manager**             | Identify rogue processes, monitor resource usage, and terminate malicious executables.                     |
+|    📒    | **Sticky Notes**             | Draggable, real-time checklist tracking current mission objectives and investigative scoring rules.        |
 
 ---
 
@@ -217,28 +217,28 @@ TOTAL SCORE = Decision Points + Valid Evidence Points - Penalties
 
 ### Scoring Matrix
 
-| Action | Points | Description |
-| :--- | :---: | :--- |
-| **Phishing Verdict (Evidence Backed)** | `+100` | Correctly identified phishing with at least 1 verified evidence flag placed. |
-| **Phishing Verdict (Blind Guess)** | `+0` | Called phishing correctly, but found 0 evidence flags (discourages guessing). |
-| **Legitimate Verdict** | `+50` | Correctly verified clean email without false alarms. |
-| **Correct Evidence Flag** | `+25` | Pinned an actual phishing indicator (spoofed domain, false urgency, mismatched link). |
-| **Incorrect Verdict** | `-50` | Marked a legitimate email as phishing, or fell for an attack. |
-| **Incorrect Evidence Flag** | `-10` | Flagged safe or standard text as suspicious. |
-| **Missed Clue Penalty** | `-25` | Overlooked an obvious threat indicator present in the communication. |
-| **Malware Neutralized** | `+100` | Quarantined a verified malicious binary or script dropper. |
-| **False Positive Quarantine** | `-25` | Quarantined a safe, legitimate project document or image. |
-| **Contradiction Penalty** | `0 Total` | Submitting flags while choosing "Legitimate" voids the investigation report. |
+| Action                                 |  Points   | Description                                                                           |
+| :------------------------------------- | :-------: | :------------------------------------------------------------------------------------ |
+| **Phishing Verdict (Evidence Backed)** |  `+100`   | Correctly identified phishing with at least 1 verified evidence flag placed.          |
+| **Phishing Verdict (Blind Guess)**     |   `+0`    | Called phishing correctly, but found 0 evidence flags (discourages guessing).         |
+| **Legitimate Verdict**                 |   `+50`   | Correctly verified clean email without false alarms.                                  |
+| **Correct Evidence Flag**              |   `+25`   | Pinned an actual phishing indicator (spoofed domain, false urgency, mismatched link). |
+| **Incorrect Verdict**                  |   `-50`   | Marked a legitimate email as phishing, or fell for an attack.                         |
+| **Incorrect Evidence Flag**            |   `-10`   | Flagged safe or standard text as suspicious.                                          |
+| **Missed Clue Penalty**                |   `-25`   | Overlooked an obvious threat indicator present in the communication.                  |
+| **Malware Neutralized**                |  `+100`   | Quarantined a verified malicious binary or script dropper.                            |
+| **False Positive Quarantine**          |   `-25`   | Quarantined a safe, legitimate project document or image.                             |
+| **Contradiction Penalty**              | `0 Total` | Submitting flags while choosing "Legitimate" voids the investigation report.          |
 
 ### Detective Ranks
 
-| Rank Badge | Rank Title | Score Bracket | Rating Description |
-| :---: | :--- | :---: | :--- |
-| 🏅 **S** | **Master Cyber Detective** | `95% – 100%` | Flawless investigation. Every clue spotted with zero false alarms. |
-| ⭐ **A** | **Senior Cyber Investigator** | `85% – 94%` | High-accuracy detection with minimal oversights. |
-| 👍 **B** | **Cyber Defense Agent** | `70% – 84%` | Solid performance; caught major threats but missed subtle cues. |
-| 📚 **C** | **Junior Analyst in Training** | `50% – 69%` | Inconsistent evidence gathering; needs additional defensive review. |
-| ⚠️ **D** | **Investigation Compromised** | `< 50%` | Critical threats missed or multiple false alarms triggered. |
+| Rank Badge | Rank Title                     | Score Bracket | Rating Description                                                  |
+| :--------: | :----------------------------- | :-----------: | :------------------------------------------------------------------ |
+|  🏅 **S**  | **Master Cyber Detective**     | `95% – 100%`  | Flawless investigation. Every clue spotted with zero false alarms.  |
+|  ⭐ **A**  | **Senior Cyber Investigator**  |  `85% – 94%`  | High-accuracy detection with minimal oversights.                    |
+|  👍 **B**  | **Cyber Defense Agent**        |  `70% – 84%`  | Solid performance; caught major threats but missed subtle cues.     |
+|  📚 **C**  | **Junior Analyst in Training** |  `50% – 69%`  | Inconsistent evidence gathering; needs additional defensive review. |
+|  ⚠️ **D**  | **Investigation Compromised**  |    `< 50%`    | Critical threats missed or multiple false alarms triggered.         |
 
 ---
 
@@ -249,6 +249,7 @@ Because CYBERZERØ is built entirely with standard web standards, there are **no
 ### Option A: Run Locally (Instant)
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/your-username/CyberZero-Phishing.git
    cd CyberZero-Phishing
@@ -258,7 +259,8 @@ Because CYBERZERØ is built entirely with standard web standards, there are **no
    - Double-click `index.html` in your file explorer, **OR**
    - Right-click `index.html` and choose **Open with > Chrome / Firefox / Edge / Safari**.
 
-3. *(Optional)* **Run via local development server**:
+3. _(Optional)_ **Run via local development server**:
+
    ```bash
    # Using Python 3:
    python -m http.server 8080
@@ -266,6 +268,7 @@ Because CYBERZERØ is built entirely with standard web standards, there are **no
    # Or using Node npx:
    npx serve .
    ```
+
    Navigate to `http://localhost:8080` in your web browser.
 
 ---
